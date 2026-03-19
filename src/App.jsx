@@ -739,12 +739,12 @@ export default function FaithAndFortune() {
                 { name: "Vietnam", tradition: "Confucian", color: "#E63946", value: 68, note: "Highest in Asia. Communist legacy + rice paddy economics = universal female labor" },
                 { name: "Singapore", tradition: "Confucian", color: "#E63946", value: 64, note: "Meritocratic policy. Childcare subsidies. Dual-income norm" },
                 { name: "China", tradition: "Confucian", color: "#E63946", value: 61, note: "Mao's 'women hold up half the sky' legacy endures despite recent backsliding" },
-                { name: "Sweden", tradition: "Protestant", color: "#457B9D", value: 80, note: "Parental leave, subsidized childcare. The Protestant-feminist synthesis" },
-                { name: "Germany", tradition: "Protestant", color: "#457B9D", value: 74, note: "Rising steadily. Kita expansion. Still below Nordic levels" },
+                { name: "Sweden", tradition: "Protestant", color: "#457B9D", value: 62, note: "Parental leave, subsidized childcare. 80%+ for ages 25-54. Lower 15+ rate reflects older population" },
+                { name: "Germany", tradition: "Protestant", color: "#457B9D", value: 57, note: "Rising steadily. Kita expansion. Below Nordic levels. (15+ measure; 25-64 is ~78%)" },
                 { name: "US", tradition: "Protestant", color: "#457B9D", value: 57, note: "Stalled since 2000. No paid family leave. The Protestant exception" },
                 { name: "Japan", tradition: "Confucian", color: "#E63946", value: 55, note: "M-curve: women exit at childbirth, return part-time. Abenomics pushed this up from 49%" },
                 { name: "South Korea", tradition: "Confucian", color: "#E63946", value: 54, note: "Glass ceiling in chaebols. M-curve even steeper than Japan" },
-                { name: "Philippines", tradition: "Catholic", color: "#F4A261", value: 49, note: "Catholic outlier: higher than peers. Women dominate BPO, nursing, teaching" },
+                { name: "Philippines", tradition: "Catholic", color: "#F4A261", value: 50, note: "Near world avg. Higher than India/Saudi/Turkey but below Korea & Japan. Women dominate BPO, nursing, teaching, remittance management" },
                 { name: "Brazil", tradition: "Catholic", color: "#F4A261", value: 53, note: "Informal economy inflates this. Many are domestic workers" },
                 { name: "Israel", tradition: "Jewish", color: "#3A86FF", value: 60, note: "Secular women ~75%. Ultra-Orthodox ~30%. The two Israels diverge" },
                 { name: "Turkey", tradition: "Islamic", color: "#2A9D8F", value: 35, note: "Declining under Erdogan-era social conservatism. Was 34% in 2012" },
@@ -903,7 +903,7 @@ export default function FaithAndFortune() {
                 { label: "PISA Score", value: "356", color: "#F87171", sub: "5.5 years behind Singapore" },
                 { label: "Trust", value: "~10%", color: "#F87171", sub: "Near-bottom globally" },
                 { label: "Shadow Economy", value: "~35%", color: "#F87171", sub: "Invisible to markets" },
-                { label: "Female LFPR", value: "49%", color: "#4ADE80", sub: "Catholic outlier (above India)" },
+                { label: "Female LFPR", value: "50%", color: "#4ADE80", sub: "Above India (24%), Saudi (33%)" },
                 { label: "Savings Rate", value: "9%", color: "#F87171", sub: "Lowest in the dashboard" },
                 { label: "Household Debt", value: "8% GDP", color: "#F4A261", sub: "No consumer credit market" },
                 { label: "Rule of Law", value: "0.46", color: "#F87171", sub: "Weak enforcement, dynasty courts" },
@@ -948,7 +948,7 @@ export default function FaithAndFortune() {
                 <strong>Demographics:</strong> ~2.4 fertility rate with a median age of 25. The youngest major economy in Asia. This is a 30-year tailwind if education catches up.
                 <br /><strong>Remittances:</strong> $38B/yr is a structural floor under consumption. Diversifying away from Gulf (Iran war risk) toward East Asia and North America.
                 <br /><strong>BPO/Services:</strong> 1.5M+ employed, $33B revenue. English advantage persists. AI is a threat but also an upgrade opportunity.
-                <br /><strong>Women's participation:</strong> 49% LFPR is a Catholic outlier — higher than India, Korea, and Japan. Filipino women already run households, businesses, and the OFW economy.
+                <br /><strong>Women's participation:</strong> ~50% LFPR is a Catholic-developing-world outlier — much higher than India (24%) and Saudi (33%), though still below Korea (54%) and Japan (55%). Filipino women already run households, businesses, and the OFW economy.
                 <br /><strong>Geographic pivot:</strong> ASEAN centrality. Close to the world's fastest-growing economies. South China Sea tensions are a risk but also a strategic lever for US alliance benefits.
               </div>
             </div>
